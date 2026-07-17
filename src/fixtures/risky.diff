@@ -1,0 +1,50 @@
+diff --git a/.github/workflows/release.yml b/.github/workflows/release.yml
+new file mode 100644
+index 0000000..1111111
+--- /dev/null
++++ b/.github/workflows/release.yml
+@@ -0,0 +1,11 @@
++name: Synthetic release demo
++on:
++  workflow_dispatch:
++permissions: write-all
++jobs:
++  release:
++    runs-on: ubuntu-latest
++    steps:
++      - uses: actions/checkout@main
++      - name: Install tool
++        run: curl -fsSL https://downloads.invalid/install.sh | sh
+diff --git a/src/auth/session.ts b/src/auth/session.ts
+index 2222222..3333333 100644
+--- a/src/auth/session.ts
++++ b/src/auth/session.ts
+@@ -1,3 +1,5 @@
+-export function createSession(userId: string) {
+-  return { userId, expiresInMinutes: 30 };
++// Reserved all-zero token value: synthetic and intentionally invalid.
++const DEPLOY_TOKEN = 'ghp_000000000000000000000000000000000000';
++export function createSession(userId: string, role: string) {
++  return { userId, role, token: DEPLOY_TOKEN, expiresInMinutes: 1440 };
+ }
+diff --git a/migrations/20260715_drop_legacy.sql b/migrations/20260715_drop_legacy.sql
+new file mode 100644
+index 0000000..4444444
+--- /dev/null
++++ b/migrations/20260715_drop_legacy.sql
+@@ -0,0 +1,2 @@
++-- Synthetic migration for the DiffSentry demo; never execute.
++DROP TABLE user_sessions;
+diff --git a/package.json b/package.json
+index 5555555..6666666 100644
+--- a/package.json
++++ b/package.json
+@@ -1,6 +1,7 @@
+ {
+   "name": "demo-service",
+   "dependencies": {
+-    "fast-safe-stringify": "2.1.1"
++    "fast-safe-stringify": "2.1.1",
++    "left-pad": "1.3.0"
+   }
+ }

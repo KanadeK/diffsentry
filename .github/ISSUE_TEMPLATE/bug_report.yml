@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a reproducible problem using only synthetic or public-safe data.
+title: '[Bug]: '
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve DiffSentry. **Do not paste real credentials, private diffs, proprietary source code, or personal data.** Reduce the problem to a synthetic example first. Report security issues privately using `SECURITY.md`.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I searched existing issues for this problem.
+          required: true
+        - label: My reproduction contains only synthetic or public-safe data.
+          required: true
+        - label: This is not a private security report.
+          required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: DiffSentry version or commit
+      description: Use the footer version or a local commit identifier.
+      placeholder: 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and operating system
+      placeholder: Firefox 128 on Windows 11
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Include the smallest synthetic diff needed to reproduce the behavior.
+      placeholder: |
+        1. Open the local application.
+        2. Paste this synthetic diff: ...
+        3. Select Analyze diff.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Additional context
+      description: Add sanitized console output or screenshots if useful. Remove source code, tokens, paths, and personal data first.
+      render: shell

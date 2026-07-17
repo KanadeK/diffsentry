@@ -1,0 +1,66 @@
+name: Feature request
+description: Propose a focused improvement to DiffSentry.
+title: '[Feature]: '
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Explain the review problem first. DiffSentry must remain deterministic, local-first, and free of backend or telemetry requirements.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I searched existing issues and the roadmap.
+          required: true
+        - label: This request does not include real secrets or private code.
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Review problem
+      description: What is difficult or error-prone today, and who encounters it?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe observable behavior, not only an implementation choice.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Primary area
+      options:
+        - Diff parsing
+        - Risk rule
+        - Scoring or report
+        - User interface
+        - Accessibility
+        - Internationalization
+        - Documentation
+        - Build or testing
+    validations:
+      required: true
+
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy and false-positive impact
+      description: Could this add storage, network access, sensitive evidence, or new false positives? Explain mitigations.
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Synthetic examples
+      description: Optional. Use only deliberately invalid, public-safe values and reserved domains.
