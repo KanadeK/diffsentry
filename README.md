@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/KanadeK/diffsentry/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/diffsentry/actions/workflows/ci.yml)
 [![Pages](https://github.com/KanadeK/diffsentry/actions/workflows/pages.yml/badge.svg)](https://github.com/KanadeK/diffsentry/actions/workflows/pages.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [简体中文](README.zh-CN.md) · [Online demo](https://kanadek.github.io/diffsentry/) · [Repository](https://github.com/KanadeK/diffsentry)
 
@@ -171,7 +171,7 @@ Do not paste real private code or secrets into a public issue. Report security c
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MITNC-1.0](LICENSE).
 
 ---
 

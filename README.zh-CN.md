@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/KanadeK/diffsentry/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/diffsentry/actions/workflows/ci.yml)
 [![Pages](https://github.com/KanadeK/diffsentry/actions/workflows/pages.yml/badge.svg)](https://github.com/KanadeK/diffsentry/actions/workflows/pages.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [English](README.md) · [在线演示](https://kanadek.github.io/diffsentry/) · [代码仓库](https://github.com/KanadeK/diffsentry)
 
@@ -129,4 +129,4 @@ npm run test:e2e
 
 提交规则或解析器变更前，请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。不要在公开 Issue 中粘贴真实密钥或私有代码；安全问题请按 [SECURITY.md](SECURITY.md) 中的私密流程报告。
 
-项目采用 [MIT License](LICENSE)。
+项目采用 [MITNC-1.0](LICENSE)。
